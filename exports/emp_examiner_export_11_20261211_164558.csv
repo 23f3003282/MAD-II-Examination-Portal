@@ -1,0 +1,8 @@
+Exam,Course,Student,Roll no,Email,Slot,Examiner,Status,Marks,Max marks,Remarks
+MAD I Project Viva,BSCS2003,Sanjoli Vashisth,23f1000001,sanjoli@emp.com,2026-12-05T10:00,Dr. Meera Iyer,completed,18.0,20.0,Excellent demo and clear answers.
+MAD I Project Viva,BSCS2003,Rahul Verma,23f1000002,rahul@emp.com,2026-12-05T10:30,Dr. Meera Iyer,completed,13.0,20.0,Works well; revise ORM relationships.
+MAD I Project Viva,BSCS2003,Ananya Das,23f1000003,ananya@emp.com,2026-12-06T11:00,Dr. Meera Iyer,completed,16.0,20.0,"Good project, minor UI issues."
+MAD II Project Viva,BSCS2006,Sanjoli Vashisth,23f1000001,sanjoli@emp.com,2026-12-09T15:00,Dr. Meera Iyer,completed,12.0,30.0,Very bad student! 
+MAD II Project Viva,BSCS2006,Rahul Verma,23f1000002,rahul@emp.com,2026-12-11T10:00,Dr. Meera Iyer,completed,25.0,30.0,Rahul you did well !
+MLF Oral Exam,BSDA2001,Rahul Verma,23f1000002,rahul@emp.com,2026-12-19T10:00,Dr. Meera Iyer,booked,,,
+MLF Oral Exam,BSDA2001,Rahul Verma,23f1000002,rahul@emp.com,2026-12-19T10:25,Dr. Meera Iyer,cancelled,,,
